@@ -22,17 +22,12 @@
   "EC674442-20261210T1430@unife-orario": {
     "titolo": "BASI DI DATI E LABORATORIO",
     "inizio": "2026-12-10T14:30",
-    "fine": "16:30"
+    "fine": "17:30"
   },
   "EC674439-20261211T1300@unife-orario": {
     "titolo": "LINGUAGGI DI PROGRAMMAZIONE E LABORATORIO",
     "inizio": "2026-12-11T13:00",
     "fine": "15:00"
-  },
-  "EC674442-20261211T1500@unife-orario": {
-    "titolo": "BASI DI DATI E LABORATORIO",
-    "inizio": "2026-12-11T15:00",
-    "fine": "18:00"
   },
   "EC674433-20261214T0830@unife-orario": {
     "titolo": "SISTEMI OPERATIVI E LABORATORIO",
